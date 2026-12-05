@@ -1,0 +1,207 @@
+{
+ "updatedAt": 1796481522626,
+ "status": {
+  "codeforces": {
+   "ok": true,
+   "count": 5
+  },
+  "codechef": {
+   "ok": true,
+   "count": 5
+  },
+  "atcoder": {
+   "ok": true,
+   "count": 8
+  },
+  "leetcode": {
+   "ok": true,
+   "count": 1
+  },
+  "hackerrank": {
+   "ok": true,
+   "count": 52
+  },
+  "hackerearth": {
+   "ok": true,
+   "count": 1
+  }
+ },
+ "contests": [
+  {
+   "id": "hackerearth-contextcon-remember-everything",
+   "platform": "hackerearth",
+   "name": "ContextCon: Remember Everything",
+   "url": "https://www.hackerearth.com/challenges/hackathon/contextcon-remember-everything/",
+   "start": 1794058200000,
+   "end": 1800207000000
+  },
+  {
+   "id": "codeforces-2286",
+   "platform": "codeforces",
+   "name": "Kotlin Heroes: Practice 15",
+   "url": "https://codeforces.com/contests/2286",
+   "start": 1796135400000,
+   "end": 1796740200000
+  },
+  {
+   "id": "hackerrank-rl-gym-dec-26",
+   "platform": "hackerrank",
+   "name": "RL Gym Hackathon",
+   "url": "https://www.hackerrank.com/contests/rl-gym-dec-26",
+   "start": 1796445000000,
+   "end": 1797597000000
+  },
+  {
+   "id": "codeforces-2294",
+   "platform": "codeforces",
+   "name": "Codeforces Round 1139 (Div. 2)",
+   "url": "https://codeforces.com/contests/2294",
+   "start": 1796481300000,
+   "end": 1796488500000
+  },
+  {
+   "id": "leetcode-weekly-contest-531",
+   "platform": "leetcode",
+   "name": "Weekly Contest 531",
+   "url": "https://leetcode.com/contest/weekly-contest-531",
+   "start": 1796524200000,
+   "end": 1796529600000
+  },
+  {
+   "id": "codechef-DSAMONDAY032",
+   "platform": "codechef",
+   "name": "Monday Munch - DSA Challenge 032 (Rated)",
+   "url": "https://www.codechef.com/DSAMONDAY032",
+   "start": 1796650200000,
+   "end": 1796661000000
+  },
+  {
+   "id": "codeforces-2291",
+   "platform": "codeforces",
+   "name": "ICPC 2026 Online Challenge 2 powered by Huawei",
+   "url": "https://codeforces.com/contests/2291",
+   "start": 1796727600000,
+   "end": 1797937200000
+  },
+  {
+   "id": "codeforces-2282",
+   "platform": "codeforces",
+   "name": "Kotlin Heroes: Episode 15",
+   "url": "https://codeforces.com/contests/2282",
+   "start": 1796740500000,
+   "end": 1796749500000
+  },
+  {
+   "id": "codechef-START268",
+   "platform": "codechef",
+   "name": "Starters 268",
+   "url": "https://www.codechef.com/START268",
+   "start": 1796826600000,
+   "end": 1796833800000
+  },
+  {
+   "id": "atcoder-abc488",
+   "platform": "atcoder",
+   "name": "AtCoder Beginner Contest 488",
+   "url": "https://atcoder.jp/contests/abc488",
+   "start": 1797076800000,
+   "end": 1797082800000
+  },
+  {
+   "id": "hackerrank-hackerrank-orchestrate-december26",
+   "platform": "hackerrank",
+   "name": "Orchestrate December'26",
+   "url": "https://www.hackerrank.com/contests/hackerrank-orchestrate-december26",
+   "start": 1797078600000,
+   "end": 1797165000000
+  },
+  {
+   "id": "atcoder-agc080",
+   "platform": "atcoder",
+   "name": "AtCoder Grand Contest 080",
+   "url": "https://atcoder.jp/contests/agc080",
+   "start": 1797163200000,
+   "end": 1797174000000
+  },
+  {
+   "id": "codeforces-2293",
+   "platform": "codeforces",
+   "name": "Educational Codeforces Round 197 (Rated for Div. 2)",
+   "url": "https://codeforces.com/contests/2293",
+   "start": 1797258900000,
+   "end": 1797266100000
+  },
+  {
+   "id": "codechef-START269",
+   "platform": "codechef",
+   "name": "Starters 269",
+   "url": "https://www.codechef.com/START269",
+   "start": 1797431400000,
+   "end": 1797438600000
+  },
+  {
+   "id": "atcoder-abc489",
+   "platform": "atcoder",
+   "name": "UNIQUE VISION Programming Contest 2026 (ChristmasAtCoder Beginner Contest 489)",
+   "url": "https://atcoder.jp/contests/abc489",
+   "start": 1797768000000,
+   "end": 1797774000000
+  },
+  {
+   "id": "codechef-START270",
+   "platform": "codechef",
+   "name": "Starters 270",
+   "url": "https://www.codechef.com/START270",
+   "start": 1798036200000,
+   "end": 1798043400000
+  },
+  {
+   "id": "atcoder-abc490",
+   "platform": "atcoder",
+   "name": "AtCoder Goods Programming Contest (AtCoder Beginner Contest 490)",
+   "url": "https://atcoder.jp/contests/abc490",
+   "start": 1798286400000,
+   "end": 1798292400000
+  },
+  {
+   "id": "atcoder-agc081",
+   "platform": "atcoder",
+   "name": "AtCoder Grand Contest 081",
+   "url": "https://atcoder.jp/contests/agc081",
+   "start": 1798372800000,
+   "end": 1798383600000
+  },
+  {
+   "id": "codechef-START271",
+   "platform": "codechef",
+   "name": "Starters 271",
+   "url": "https://www.codechef.com/START271",
+   "start": 1798641000000,
+   "end": 1798648200000
+  },
+  {
+   "id": "atcoder-abc491",
+   "platform": "atcoder",
+   "name": "AtCoder Beginner Contest 491",
+   "url": "https://atcoder.jp/contests/abc491",
+   "start": 1798891200000,
+   "end": 1798897200000
+  },
+  {
+   "id": "atcoder-agc082",
+   "platform": "atcoder",
+   "name": "AtCoder Grand Contest 082",
+   "url": "https://atcoder.jp/contests/agc082",
+   "start": 1800187200000,
+   "end": 1800198000000
+  },
+  {
+   "id": "atcoder-agc083",
+   "platform": "atcoder",
+   "name": "AtCoder Grand Contest 083",
+   "url": "https://atcoder.jp/contests/agc083",
+   "start": 1800792000000,
+   "end": 1800802800000
+  }
+ ]
+}
