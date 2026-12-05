@@ -2,9 +2,9 @@ import { PLATFORMS } from '../platforms.js';
 import { formatCountdown, formatDuration, formatShortDay, formatTime, relative } from '../lib/time.js';
 import { downloadIcs, googleCalendarUrl } from '../lib/calendar.js';
 import { CalendarIcon, DownloadIcon, ExternalIcon, StarIcon } from './Icons.jsx';
-import PlatformBadge from './PlatformBadge.jsx';
+import PlatformBadge, { PlatformAvatar } from './PlatformBadge.jsx';
 
-export default function ContestCard({ contest: c, now, starred, onToggleStar }) {
+export default function ContestCard({ contest: c, now, starred, onToggleStar, onIcs }) {
   const live = c.start <= now && now < c.end;
   const soon = !live && c.start - now < 3 * 3600000;
   const progress = live ? ((now - c.start) / (c.end - c.start)) * 100 : 0;
@@ -13,11 +13,13 @@ export default function ContestCard({ contest: c, now, starred, onToggleStar }) 
 
   return (
     <article className={`card${live ? ' is-live' : ''}`} style={{ '--pc': color }}>
+      <PlatformAvatar platform={c.platform} />
       <div className="card-main">
         <div className="card-meta">
           <PlatformBadge platform={c.platform} />
           {live && <span className="pill pill-live">Live</span>}
           {soon && <span className="pill pill-soon">Starting soon</span>}
+          {starred && <span className="pill pill-star">Bookmarked</span>}
         </div>
         <h3 className="card-title">
           <a href={c.url} target="_blank" rel="noreferrer">
@@ -57,7 +59,7 @@ export default function ContestCard({ contest: c, now, starred, onToggleStar }) 
           <a className="icon-btn" href={googleCalendarUrl(c)} target="_blank" rel="noreferrer" title="Add to Google Calendar">
             <CalendarIcon />
           </a>
-          <button className="icon-btn" onClick={() => downloadIcs([c], `${c.id}.ics`)} title="Download .ics (Apple / Outlook)">
+          <button className="icon-btn" onClick={() => (downloadIcs([c], `${c.id}.ics`), onIcs?.(c))} title="Download .ics (Apple / Outlook)">
             <DownloadIcon />
           </button>
           <a className="icon-btn" href={c.url} target="_blank" rel="noreferrer" title="Open contest page">
