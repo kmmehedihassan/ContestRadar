@@ -23,7 +23,7 @@ import {
   XIcon,
 } from './components/Icons.jsx';
 
-const REPO_URL = 'https://github.com/kmmehedihassan/IUT-CP-Scheduler';
+const REPO_URL = 'https://github.com/kmmehedihassan/ContestRadar';
 const REMIND_BEFORE = 10 * 60000;
 const DAY = 86400000;
 const TABS = [
@@ -223,7 +223,7 @@ export default function App() {
         <a className="brand" href="./">
           <img src="./favicon.svg" alt="" width="36" height="36" />
           <div>
-            <h1>IUT CP Scheduler</h1>
+            <h1>Contest Radar</h1>
             <p>Every upcoming programming contest, in your time zone</p>
           </div>
         </a>
@@ -398,7 +398,7 @@ export default function App() {
           </button>
         </span>
         <span>
-          Made for IUT competitive programmers · <a href={REPO_URL}>GitHub</a>
+          Built at IUT for competitive programmers · <a href={REPO_URL}>GitHub</a>
         </span>
       </footer>
 

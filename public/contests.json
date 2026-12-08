@@ -1,9 +1,9 @@
 {
- "updatedAt": 1796482765808,
+ "updatedAt": 1796737001227,
  "status": {
   "codeforces": {
    "ok": true,
-   "count": 5
+   "count": 7
   },
   "codechef": {
    "ok": true,
@@ -52,30 +52,6 @@
    "end": 1797597000000
   },
   {
-   "id": "codeforces-2294",
-   "platform": "codeforces",
-   "name": "Codeforces Round 1139 (Div. 2)",
-   "url": "https://codeforces.com/contests/2294",
-   "start": 1796481300000,
-   "end": 1796488500000
-  },
-  {
-   "id": "leetcode-weekly-contest-531",
-   "platform": "leetcode",
-   "name": "Weekly Contest 531",
-   "url": "https://leetcode.com/contest/weekly-contest-531",
-   "start": 1796524200000,
-   "end": 1796529600000
-  },
-  {
-   "id": "codechef-DSAMONDAY032",
-   "platform": "codechef",
-   "name": "Monday Munch - DSA Challenge 032 (Rated)",
-   "url": "https://www.codechef.com/DSAMONDAY032",
-   "start": 1796650200000,
-   "end": 1796661000000
-  },
-  {
    "id": "codeforces-2291",
    "platform": "codeforces",
    "name": "ICPC 2026 Online Challenge 2 powered by Huawei",
@@ -100,6 +76,14 @@
    "end": 1796833800000
   },
   {
+   "id": "codeforces-2295",
+   "platform": "codeforces",
+   "name": "Codeforces Round 1140 (Div. 3)",
+   "url": "https://codeforces.com/contests/2295",
+   "start": 1796999700000,
+   "end": 1797007800000
+  },
+  {
    "id": "atcoder-abc488",
    "platform": "atcoder",
    "name": "AtCoder Beginner Contest 488",
@@ -116,6 +100,22 @@
    "end": 1797165000000
   },
   {
+   "id": "leetcode-weekly-contest-532",
+   "platform": "leetcode",
+   "name": "Weekly Contest 532",
+   "url": "https://leetcode.com/contest/weekly-contest-532",
+   "start": 1797129000000,
+   "end": 1797134400000
+  },
+  {
+   "id": "codeforces-2296",
+   "platform": "codeforces",
+   "name": "2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+   "url": "https://codeforces.com/contests/2296",
+   "start": 1797149100000,
+   "end": 1797167100000
+  },
+  {
    "id": "atcoder-agc080",
    "platform": "atcoder",
    "name": "AtCoder Grand Contest 080",
@@ -130,6 +130,14 @@
    "url": "https://codeforces.com/contests/2293",
    "start": 1797258900000,
    "end": 1797266100000
+  },
+  {
+   "id": "codeforces-2297",
+   "platform": "codeforces",
+   "name": "Codeforces Round (Div. 2)",
+   "url": "https://codeforces.com/contests/2297",
+   "start": 1797345300000,
+   "end": 1797352500000
   },
   {
    "id": "codechef-START269",
@@ -186,6 +194,14 @@
    "url": "https://atcoder.jp/contests/abc491",
    "start": 1798891200000,
    "end": 1798897200000
+  },
+  {
+   "id": "codechef-START272",
+   "platform": "codechef",
+   "name": "Starters 272",
+   "url": "https://www.codechef.com/START272",
+   "start": 1799245800000,
+   "end": 1799253000000
   },
   {
    "id": "atcoder-agc082",

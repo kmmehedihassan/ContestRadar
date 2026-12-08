@@ -1,6 +1,6 @@
 {
-  "name": "IUT CP Scheduler",
-  "short_name": "CP Scheduler",
+  "name": "Contest Radar",
+  "short_name": "Contest Radar",
   "description": "Every upcoming competitive programming contest, in your time zone.",
   "start_url": "./",
   "scope": "./",

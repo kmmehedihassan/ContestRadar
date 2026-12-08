@@ -1,22 +1,22 @@
 <div align="center">
 
-<img src="public/favicon.svg" width="72" height="72" alt="IUT CP Scheduler logo" />
+<img src="public/favicon.svg" width="72" height="72" alt="Contest Radar logo" />
 
-# IUT CP Scheduler
+# Contest Radar
 
-**Every upcoming competitive programming contest in one place, in your own time zone.**
+**Every upcoming competitive programming contest on one radar, in your own time zone.**
 
 Codeforces · CodeChef · AtCoder · LeetCode · HackerRank · HackerEarth
 
-[![Deploy](https://github.com/kmmehedihassan/IUT-CP-Scheduler/actions/workflows/deploy.yml/badge.svg)](https://github.com/kmmehedihassan/IUT-CP-Scheduler/actions/workflows/deploy.yml)
+[![Deploy](https://github.com/kmmehedihassan/ContestRadar/actions/workflows/deploy.yml/badge.svg)](https://github.com/kmmehedihassan/ContestRadar/actions/workflows/deploy.yml)
 ![React](https://img.shields.io/badge/React-18-61dafb?logo=react&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-6-646cff?logo=vite&logoColor=white)
 ![Hosting](https://img.shields.io/badge/hosting-GitHub%20Pages-222?logo=github)
 ![Cost](https://img.shields.io/badge/cost-%240-2ea44f)
 
-### [🚀 Open the live site →](https://kmmehedihassan.github.io/IUT-CP-Scheduler/)
+### [🚀 Open the live site →](https://kmmehedihassan.github.io/ContestRadar/)
 
-<img src="docs/screenshots/overview-dark.png" alt="IUT CP Scheduler, dark theme" width="900" />
+<img src="docs/screenshots/overview-dark.png" alt="Contest Radar, dark theme" width="900" />
 
 </div>
 
@@ -36,7 +36,7 @@ Codeforces · CodeChef · AtCoder · LeetCode · HackerRank · HackerEarth
 
 ## Why
 
-Competitive programmers check five or six websites to know what's coming up, and each one shows times in a different time zone. **IUT CP Scheduler** collects them all into one fast schedule, shows every time in *your* local time (Asia/Dhaka for IUT), and helps you not miss a round: countdowns, bookmarks, reminders and one-click calendar export.
+Competitive programmers check five or six websites to know what's coming up, and each one shows times in a different time zone. **Contest Radar** collects them all into one fast schedule, shows every time in *your* local time (Asia/Dhaka for IUT), and helps you not miss a round: countdowns, bookmarks, reminders and one-click calendar export.
 
 ## Features
 
@@ -102,11 +102,11 @@ flowchart LR
 Requires **Node.js 18+** (20 or 22 recommended).
 
 ```bash
-git clone https://github.com/kmmehedihassan/IUT-CP-Scheduler.git
+git clone https://github.com/kmmehedihassan/ContestRadar.git
 ```
 
 ```bash
-cd IUT-CP-Scheduler
+cd ContestRadar
 ```
 
 ```bash
@@ -152,7 +152,7 @@ The site is built by GitHub Actions and published to GitHub Pages. You only set 
 - **Manual:** **Actions** tab → **Deploy to GitHub Pages** → **Run workflow** → branch `main` → **Run workflow**.
 - **Re-run a failed run:** open it → **Re-run all jobs**.
 
-When both jobs (build, deploy) show a green ✔, the site is live at **https://kmmehedihassan.github.io/IUT-CP-Scheduler/**.
+When both jobs (build, deploy) show a green ✔, the site is live at **https://kmmehedihassan.github.io/ContestRadar/**.
 
 > ℹ️ GitHub runs scheduled workflows from the **default branch** only, and pauses them after 60 days with no repository activity. If that happens, re-enable the workflow from the Actions tab.
 
@@ -210,5 +210,5 @@ Issues and pull requests are welcome, whether it's a new judge, a bug, or a UI i
 ---
 
 <div align="center">
-Made with ☕ for the competitive programmers of <b>Islamic University of Technology (IUT)</b>.
+Built with ☕ at <b>Islamic University of Technology (IUT)</b> for competitive programmers everywhere.<br/><sub>Formerly <i>IUT CP Scheduler</i>.</sub>
 </div>

@@ -19,7 +19,7 @@ export function buildIcs(contests) {
   const events = contests.map((c) =>
     [
       'BEGIN:VEVENT',
-      `UID:${c.id}@iut-cp-scheduler`,
+      `UID:${c.id}@contest-radar`,
       `DTSTAMP:${stamp}`,
       `DTSTART:${icsDate(c.start)}`,
       `DTEND:${icsDate(c.end)}`,
@@ -34,7 +34,7 @@ export function buildIcs(contests) {
       'END:VEVENT',
     ].join('\r\n'),
   );
-  return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//IUT CP Scheduler//EN', 'CALSCALE:GREGORIAN', ...events, 'END:VCALENDAR'].join('\r\n');
+  return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Contest Radar//EN', 'CALSCALE:GREGORIAN', ...events, 'END:VCALENDAR'].join('\r\n');
 }
 
 export function downloadIcs(contests, filename) {

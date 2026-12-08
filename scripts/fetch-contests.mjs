@@ -15,7 +15,7 @@ import {
 } from './parsers.mjs';
 
 const OUT = resolve(dirname(fileURLToPath(import.meta.url)), '../public/contests.json');
-const UA = 'Mozilla/5.0 (compatible; IUT-CP-Scheduler/2.0)';
+const UA = 'Mozilla/5.0 (compatible; ContestRadar/2.0)';
 
 async function get(url, init = {}, as = 'json') {
   const res = await fetch(url, {
